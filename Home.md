@@ -17,3 +17,6 @@ The EANx Analyzer project is meant to be a DIY O2 Analyzer.
 **Use at your own risk.  Inaccurate gas analysis can lead to serious personal injury or death.**  
 
 If you are using the device and software for critical purposes, please seek proper training and know the limits of devices of this type. 
+
+## Prototypes
+There are currently two prototypes built on custom PCBs, [Prototype information can be found here.](https://github.com/lbehrler/EANx-Analyzer-Arduino/wiki/Prototypes) 
