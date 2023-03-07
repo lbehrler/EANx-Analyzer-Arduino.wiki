@@ -7,3 +7,7 @@ Both of these additions are for testing of future expansions.
 
 ## Gerber files
 There are Gerber files available for the Small Hat prototype and for the Big Hat prototype 
+
+## Soldering Guides
+
+Big Hat Soldering Guide
