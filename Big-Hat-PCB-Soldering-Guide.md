@@ -13,6 +13,8 @@ On the back side of the board install pin headers at U1 (note pin headers not pi
 1x JST 2-pin socket 2.0mm 
 
 ### Step 2a - Optional JST Socket
+If you are building an experimental board and wish to try dual sensors or functions with an external momentary switch, then install these sockets. 
+
 ![](https://github.com/lbehrler/EANx-Analyzer-Arduino/blob/main/Wikifiles/Big%20Hat%20Step%202-opt.png)
 
 2x JST 2-pin socket 2.0mm 
